@@ -1,16 +1,30 @@
+<div align="center">
+
 # finport-datapipeline
+
+**A local store of public economic and company data that never forgets**
 
 [![PyPI](https://img.shields.io/pypi/v/finport-datapipeline)](https://pypi.org/project/finport-datapipeline/)
 [![Python](https://img.shields.io/pypi/pyversions/finport-datapipeline)](https://pypi.org/project/finport-datapipeline/)
 [![CI](https://github.com/alanvaa06/finport-datapipeline/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/alanvaa06/finport-datapipeline/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/alanvaa06/finport-datapipeline/blob/main/LICENSE)
 [![pandas 2](https://img.shields.io/badge/pandas-2.x-150458)](https://pandas.pydata.org)
+[![DuckDB 2](https://img.shields.io/badge/DuckDB-2.x-fff000?logo=duckdb&logoColor=black)](https://duckdb.org)
 [![Typed](https://img.shields.io/badge/typing-typed-informational)](https://peps.python.org/pep-0561/)
 
-**A local store of public economic and company data that never forgets.** It downloads a
-series' history once, then only what changed. A revision adds a row instead of overwriting one,
-so you can read any series **as it was known on a past date**: what a backtest needs to avoid
-look-ahead bias.
+[What's inside](#whats-inside) · [Quick start](#quick-start) · [Command line](#command-line) · [Keys](#keys) · [As of a past date](#reading-as-of-a-past-date) · [Data terms](#data-terms) · [Development](#development)
+
+| 1,293 | 44 | 61 | 14 |
+| :---: | :---: | :---: | :---: |
+| curated macro series | economies | indicators | data sources |
+
+</div>
+
+---
+
+It downloads a series' history once, then only what changed. A revision adds a row instead of
+overwriting one, so you can read any series **as it was known on a past date**: what a backtest
+needs to avoid look-ahead bias.
 
 | | |
 |---|---|
@@ -155,7 +169,7 @@ that call the real APIs are marked `live` and run only when asked: `pytest -m li
 
 ## Authors
 
-Alan Vazquez ([@alanvaa06](https://github.com/alanvaa06)) and Eduardo Ramos, CFA
+Alan Vazquez, CFA ([@alanvaa06](https://github.com/alanvaa06)) and Eduardo Ramos, CFA
 ([@EERamos](https://github.com/EERamos)).
 
 ## License
